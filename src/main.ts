@@ -10,7 +10,7 @@ async function bootstrap() {
 
 	app.use(cookieParser())
 	app.enableCors({
-		origin: [process.env.CLIENT_URL],
+		origin: [process.env.CLIENT_URL, 'http://136.234.124.13:3000'],
 		credentials: true,
 		exposedHeaders: 'set-cookies'
 	})
