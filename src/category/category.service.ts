@@ -17,9 +17,6 @@ export class CategoryService {
 				storeId
 			}
 		})
-		if (сategories.length === 0) {
-			throw new NotFoundException('Магазин не найден')
-		}
 		return сategories
 	}
 
